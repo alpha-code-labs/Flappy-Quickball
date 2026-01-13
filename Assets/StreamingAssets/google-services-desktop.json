@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "987276095340",
+    "project_id": "flappy-quickball",
+    "storage_bucket": "flappy-quickball.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:987276095340:android:5b6868f9bd60889a644d49",
+        "android_client_info": {
+          "package_name": "com.AlphaCodeLabs.FlappyQuickball"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBaf1nbUyOQz_kwSODECvvOBnVVfaL35Lc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
